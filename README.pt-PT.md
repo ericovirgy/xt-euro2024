@@ -46,4 +46,9 @@ Detalhe (em inglês): [metodologia](docs/METHODOLOGY.md) · [case study](docs/RE
 Um torneio curto, 3 a 7 jogos por jogador, adversários desiguais. Só dados de eventos: sem tracking, dados
 físicos, idade, contratos ou valor de mercado. Guarda-redes sem perfil.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/statsbomb/logo-reversed.png">
+  <img alt="Hudl StatsBomb" src="assets/statsbomb/logo-default.png" width="240">
+</picture>
+
 Dados fornecidos pela [StatsBomb](https://github.com/statsbomb/open-data).

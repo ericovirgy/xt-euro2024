@@ -53,6 +53,11 @@ proof that he fits a role.
 
 ## Data and attribution
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/statsbomb/logo-reversed.png">
+  <img alt="Hudl StatsBomb" src="assets/statsbomb/logo-default.png" width="240">
+</picture>
+
 Data provided by [StatsBomb](https://github.com/statsbomb/open-data), used under their open data terms. Raw
 data is not redistributed here. The results in this repository are my own analysis, not StatsBomb's opinions.
 Use of the data is governed by the StatsBomb Public Data User Agreement, which also asks publications to carry

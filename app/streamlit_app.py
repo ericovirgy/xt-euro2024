@@ -519,4 +519,6 @@ st.sidebar.caption(
     "Data provided by StatsBomb. 51 matches; 3 to 7 per player. "
     "Use the numbers to decide whom to watch, not whom to sign."
 )
+LOGO = Path(__file__).resolve().parents[1] / "assets" / "statsbomb" / "logo-default.png"
+st.sidebar.image(str(LOGO), width=200)
 PAGES[choice]()
