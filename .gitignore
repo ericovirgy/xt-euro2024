@@ -1,0 +1,5 @@
+data/
+output/*.sqlite
+.venv/
+__pycache__/
+.pytest_cache/
