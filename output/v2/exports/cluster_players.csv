@@ -1,0 +1,171 @@
+player_id,family,cluster,cluster_name,pc1,pc2,pc_variance
+3043,AM/W,1,Low passes into box / Low box entries,-0.1362,3.5415,0.4982
+3089,AM/W,1,Low passes into box / Low box entries,0.4012,1.0769,0.4982
+3193,AM/W,0,High passes into box / High box entries,0.2171,2.2348,0.4982
+3620,AM/W,1,Low passes into box / Low box entries,-4.992,-1.7394,0.4982
+4354,AM/W,1,Low passes into box / Low box entries,-3.2941,2.5364,0.4982
+5477,AM/W,0,High passes into box / High box entries,4.4689,-1.7761,0.4982
+5487,AM/W,1,Low passes into box / Low box entries,-1.1284,1.9629,0.4982
+7156,AM/W,0,High passes into box / High box entries,1.1101,-0.9442,0.4982
+7975,AM/W,1,Low passes into box / Low box entries,-0.5266,-1.898,0.4982
+8518,AM/W,1,Low passes into box / Low box entries,-1.6076,1.4102,0.4982
+10287,AM/W,1,Low passes into box / Low box entries,-2.9206,1.8198,0.4982
+16528,AM/W,1,Low passes into box / Low box entries,-1.9072,-1.5293,0.4982
+16532,AM/W,0,High passes into box / High box entries,1.6487,1.7948,0.4982
+18360,AM/W,0,High passes into box / High box entries,2.2651,-2.506,0.4982
+19316,AM/W,1,Low passes into box / Low box entries,-0.5867,0.2741,0.4982
+20750,AM/W,0,High passes into box / High box entries,1.1406,-2.7857,0.4982
+21209,AM/W,1,Low passes into box / Low box entries,-0.2485,0.3527,0.4982
+22084,AM/W,0,High passes into box / High box entries,-0.1441,-1.7565,0.4982
+23650,AM/W,0,High passes into box / High box entries,4.1281,-2.2794,0.4982
+24977,AM/W,0,High passes into box / High box entries,1.5684,-0.1396,0.4982
+28032,AM/W,1,Low passes into box / Low box entries,-3.137,-0.4795,0.4982
+30401,AM/W,1,Low passes into box / Low box entries,-0.3757,0.2117,0.4982
+30714,AM/W,1,Low passes into box / Low box entries,-2.1891,0.1636,0.4982
+31089,AM/W,1,Low passes into box / Low box entries,-3.6513,-2.3889,0.4982
+38975,AM/W,1,Low passes into box / Low box entries,-0.9722,0.4681,0.4982
+39167,AM/W,0,High passes into box / High box entries,0.8397,1.0772,0.4982
+39565,AM/W,0,High passes into box / High box entries,1.682,0.3139,0.4982
+40724,AM/W,0,High passes into box / High box entries,2.2694,2.5026,0.4982
+56905,AM/W,1,Low passes into box / Low box entries,0.1414,-0.8866,0.4982
+68574,AM/W,0,High passes into box / High box entries,3.6158,0.4623,0.4982
+116587,AM/W,0,High passes into box / High box entries,1.3577,1.2248,0.4982
+134209,AM/W,1,Low passes into box / Low box entries,-3.5763,-2.5804,0.4982
+151813,AM/W,1,Low passes into box / Low box entries,-1.6071,0.112,0.4982
+316046,AM/W,0,High passes into box / High box entries,6.1464,0.1495,0.4982
+3077,CB,1,Low xt added by passes / Low passes into box,-0.8137,1.4483,0.4203
+3167,CB,0,High xt added by passes / High passes into box,7.2296,-1.3489,0.4203
+3244,CB,1,Low xt added by passes / Low passes into box,-2.0465,3.3865,0.4203
+3669,CB,1,Low xt added by passes / Low passes into box,-0.1391,-0.5486,0.4203
+3959,CB,1,Low xt added by passes / Low passes into box,-0.2677,0.9026,0.4203
+4353,CB,0,High xt added by passes / High passes into box,4.0215,2.1784,0.4203
+4626,CB,1,Low xt added by passes / Low passes into box,-1.3452,-0.7167,0.4203
+5202,CB,1,Low xt added by passes / Low passes into box,-1.5486,0.7993,0.4203
+5206,CB,1,Low xt added by passes / Low passes into box,1.1002,2.1203,0.4203
+5537,CB,0,High xt added by passes / High passes into box,3.6302,-1.9419,0.4203
+5544,CB,0,High xt added by passes / High passes into box,3.7013,-1.2462,0.4203
+5549,CB,1,Low xt added by passes / Low passes into box,-1.6355,2.2235,0.4203
+5603,CB,1,Low xt added by passes / Low passes into box,-0.6534,2.141,0.4203
+6321,CB,0,High xt added by passes / High passes into box,1.6863,2.0558,0.4203
+6990,CB,1,Low xt added by passes / Low passes into box,-0.1045,2.0984,0.4203
+7108,CB,1,Low xt added by passes / Low passes into box,-2.1051,0.0979,0.4203
+7480,CB,0,High xt added by passes / High passes into box,1.8259,1.5009,0.4203
+7655,CB,1,Low xt added by passes / Low passes into box,-2.5428,0.0227,0.4203
+7787,CB,0,High xt added by passes / High passes into box,1.0038,-0.0831,0.4203
+7839,CB,1,Low xt added by passes / Low passes into box,-2.9791,-0.5954,0.4203
+8221,CB,1,Low xt added by passes / Low passes into box,-0.5645,1.1186,0.4203
+8247,CB,0,High xt added by passes / High passes into box,2.8399,-1.0838,0.4203
+8291,CB,1,Low xt added by passes / Low passes into box,-2.9238,-0.4225,0.4203
+8509,CB,0,High xt added by passes / High passes into box,0.9178,-2.0515,0.4203
+8519,CB,1,Low xt added by passes / Low passes into box,-1.0742,0.4722,0.4203
+8815,CB,1,Low xt added by passes / Low passes into box,0.1354,1.2631,0.4203
+8854,CB,1,Low xt added by passes / Low passes into box,0.2125,-0.2696,0.4203
+11116,CB,1,Low xt added by passes / Low passes into box,-2.0592,-0.8357,0.4203
+16047,CB,1,Low xt added by passes / Low passes into box,-3.5989,-3.2915,0.4203
+16298,CB,1,Low xt added by passes / Low passes into box,-0.0479,0.2027,0.4203
+16469,CB,0,High xt added by passes / High passes into box,0.8161,-2.3569,0.4203
+17592,CB,1,Low xt added by passes / Low passes into box,-1.5622,0.8082,0.4203
+18617,CB,0,High xt added by passes / High passes into box,1.8521,1.5631,0.4203
+20016,CB,1,Low xt added by passes / Low passes into box,-0.1032,0.0483,0.4203
+22128,CB,1,Low xt added by passes / Low passes into box,-0.8004,1.7226,0.4203
+27719,CB,1,Low xt added by passes / Low passes into box,-0.5034,-2.8471,0.4203
+28272,CB,1,Low xt added by passes / Low passes into box,0.0943,-1.3258,0.4203
+31908,CB,1,Low xt added by passes / Low passes into box,-2.0661,-0.6032,0.4203
+34526,CB,1,Low xt added by passes / Low passes into box,-1.025,1.6334,0.4203
+37148,CB,1,Low xt added by passes / Low passes into box,-1.1537,-1.1377,0.4203
+39136,CB,0,High xt added by passes / High passes into box,1.6087,0.7358,0.4203
+39615,CB,1,Low xt added by passes / Low passes into box,-2.5276,-1.424,0.4203
+41768,CB,0,High xt added by passes / High passes into box,3.9597,0.5105,0.4203
+44166,CB,1,Low xt added by passes / Low passes into box,0.2643,-3.2325,0.4203
+48383,CB,0,High xt added by passes / High passes into box,2.8829,-1.2193,0.4203
+81330,CB,1,Low xt added by passes / Low passes into box,-0.9354,-0.5153,0.4203
+133305,CB,1,Low xt added by passes / Low passes into box,-0.5417,0.0705,0.4203
+205932,CB,1,Low xt added by passes / Low passes into box,-2.1142,-2.0276,0.4203
+3205,FB,0,Low xg assisted / Low box entries,-2.6927,0.4543,0.5028
+3306,FB,0,Low xg assisted / Low box entries,-2.042,0.3959,0.5028
+3308,FB,0,Low xg assisted / Low box entries,0.5318,2.7228,0.5028
+3655,FB,0,Low xg assisted / Low box entries,-1.4858,0.0324,0.5028
+4445,FB,0,Low xg assisted / Low box entries,0.3979,2.264,0.5028
+5579,FB,1,High box entries / High progressive carries,4.5619,4.1205,0.5028
+5721,FB,0,Low xg assisted / Low box entries,-0.6862,0.5804,0.5028
+6704,FB,0,Low xg assisted / Low box entries,0.4822,-0.5549,0.5028
+6989,FB,0,Low xg assisted / Low box entries,-2.5334,-0.4229,0.5028
+7005,FB,1,High box entries / High progressive carries,4.9352,0.4715,0.5028
+7796,FB,0,Low xg assisted / Low box entries,-2.4607,-1.5365,0.5028
+7979,FB,0,Low xg assisted / Low box entries,-0.1792,0.5557,0.5028
+8125,FB,0,Low xg assisted / Low box entries,-0.5267,0.2267,0.5028
+9722,FB,0,Low xg assisted / Low box entries,-1.8566,-2.0042,0.5028
+10826,FB,0,Low xg assisted / Low box entries,0.0434,-1.3815,0.5028
+11514,FB,0,Low xg assisted / Low box entries,-1.5394,1.186,0.5028
+11821,FB,1,High box entries / High progressive carries,3.5479,0.8305,0.5028
+12407,FB,1,High box entries / High progressive carries,3.2517,2.0539,0.5028
+16016,FB,0,Low xg assisted / Low box entries,0.0672,1.4774,0.5028
+16554,FB,0,Low xg assisted / Low box entries,0.8283,-0.6306,0.5028
+16570,FB,0,Low xg assisted / Low box entries,0.1916,1.1824,0.5028
+16879,FB,0,Low xg assisted / Low box entries,-0.5109,-0.116,0.5028
+17620,FB,0,Low xg assisted / Low box entries,-0.7815,0.9659,0.5028
+22308,FB,0,Low xg assisted / Low box entries,-1.8794,0.2522,0.5028
+24547,FB,0,Low xg assisted / Low box entries,0.6395,0.8652,0.5028
+24861,FB,0,Low xg assisted / Low box entries,-1.4736,-2.4762,0.5028
+25036,FB,0,Low xg assisted / Low box entries,-1.2265,-0.1316,0.5028
+28211,FB,0,Low xg assisted / Low box entries,-1.5666,-0.2158,0.5028
+30438,FB,1,High box entries / High progressive carries,2.8067,-0.62,0.5028
+33018,FB,0,Low xg assisted / Low box entries,-0.7296,-0.5719,0.5028
+34600,FB,0,Low xg assisted / Low box entries,-1.2459,-0.2914,0.5028
+41092,FB,1,High box entries / High progressive carries,1.7494,-0.7586,0.5028
+45190,FB,1,High box entries / High progressive carries,5.0435,-7.8294,0.5028
+49097,FB,0,Low xg assisted / Low box entries,-2.0314,0.4215,0.5028
+137487,FB,0,Low xg assisted / Low box entries,-1.6303,-1.5176,0.5028
+3026,MID,0,High xt added by carries / High box entries,2.6091,-0.5172,0.4911
+3500,MID,1,Low xt added by carries / Low box entries,-0.3892,2.1577,0.4911
+3570,MID,0,High xt added by carries / High box entries,1.7845,1.0322,0.4911
+3943,MID,1,Low xt added by carries / Low box entries,-1.6937,-0.0907,0.4911
+3961,MID,0,High xt added by carries / High box entries,4.2178,0.4012,0.4911
+4870,MID,1,Low xt added by carries / Low box entries,-1.8135,0.98,0.4911
+5204,MID,0,High xt added by carries / High box entries,7.7247,1.1545,0.4911
+5574,MID,0,High xt added by carries / High box entries,2.9642,4.7577,0.4911
+6655,MID,0,High xt added by carries / High box entries,4.9252,-1.8376,0.4911
+6765,MID,1,Low xt added by carries / Low box entries,-1.4132,1.3389,0.4911
+6798,MID,1,Low xt added by carries / Low box entries,-2.0441,-0.6464,0.4911
+6983,MID,1,Low xt added by carries / Low box entries,-2.1953,0.6387,0.4911
+7039,MID,1,Low xt added by carries / Low box entries,-0.5613,-0.7071,0.4911
+8181,MID,1,Low xt added by carries / Low box entries,0.8784,-0.058,0.4911
+8506,MID,1,Low xt added by carries / Low box entries,0.3183,-0.4879,0.4911
+8967,MID,1,Low xt added by carries / Low box entries,-2.393,-0.5786,0.4911
+9195,MID,1,Low xt added by carries / Low box entries,-0.9493,3.2734,0.4911
+10481,MID,1,Low xt added by carries / Low box entries,0.1843,1.744,0.4911
+10916,MID,1,Low xt added by carries / Low box entries,-0.5165,-0.7414,0.4911
+10919,MID,1,Low xt added by carries / Low box entries,-0.0221,-1.3485,0.4911
+12169,MID,1,Low xt added by carries / Low box entries,-1.8836,3.3652,0.4911
+12293,MID,1,Low xt added by carries / Low box entries,-2.3344,0.7659,0.4911
+15503,MID,1,Low xt added by carries / Low box entries,-1.2693,0.483,0.4911
+15896,MID,1,Low xt added by carries / Low box entries,0.826,-1.3791,0.4911
+16344,MID,1,Low xt added by carries / Low box entries,-2.6982,-2.4917,0.4911
+21582,MID,0,High xt added by carries / High box entries,2.7362,-2.3655,0.4911
+24438,MID,1,Low xt added by carries / Low box entries,-2.261,-1.2854,0.4911
+30913,MID,1,Low xt added by carries / Low box entries,-2.6948,0.1885,0.4911
+31968,MID,1,Low xt added by carries / Low box entries,-3.5497,-0.8175,0.4911
+34639,MID,0,High xt added by carries / High box entries,3.5128,-2.067,0.4911
+39460,MID,1,Low xt added by carries / Low box entries,-0.9138,1.9559,0.4911
+41202,MID,1,Low xt added by carries / Low box entries,-0.1621,-2.1962,0.4911
+42822,MID,1,Low xt added by carries / Low box entries,-1.2205,-2.03,0.4911
+48347,MID,1,Low xt added by carries / Low box entries,-1.1569,-0.3568,0.4911
+57303,MID,1,Low xt added by carries / Low box entries,1.1878,-0.2122,0.4911
+99174,MID,1,Low xt added by carries / Low box entries,0.2661,-2.0222,0.4911
+2972,ST,0,Low progressive carries / Low dribbles attempted,0.3531,-1.9278,0.6553
+2988,ST,0,Low progressive carries / Low dribbles attempted,1.8383,1.5978,0.6553
+3009,ST,1,High progressive carries / High dribbles attempted,8.1387,-1.7095,0.6553
+3289,ST,0,Low progressive carries / Low dribbles attempted,-1.8852,0.5195,0.6553
+3325,ST,0,Low progressive carries / Low dribbles attempted,-2.4534,0.6664,0.6553
+3477,ST,0,Low progressive carries / Low dribbles attempted,-1.3337,-1.6893,0.6553
+5207,ST,0,Low progressive carries / Low dribbles attempted,-1.05,0.149,0.6553
+5545,ST,0,Low progressive carries / Low dribbles attempted,-0.1965,-0.2854,0.6553
+8966,ST,0,Low progressive carries / Low dribbles attempted,0.3456,-2.8622,0.6553
+10955,ST,0,Low progressive carries / Low dribbles attempted,-1.0617,-0.2818,0.6553
+10992,ST,0,Low progressive carries / Low dribbles attempted,-1.4332,0.9823,0.6553
+31193,ST,0,Low progressive carries / Low dribbles attempted,-1.5804,-0.3331,0.6553
+31866,ST,0,Low progressive carries / Low dribbles attempted,-1.7677,0.6999,0.6553
+33234,ST,0,Low progressive carries / Low dribbles attempted,0.4486,2.3537,0.6553
+38229,ST,1,High progressive carries / High dribbles attempted,4.6486,2.7252,0.6553
+38759,ST,0,Low progressive carries / Low dribbles attempted,-1.9766,-0.6119,0.6553
+51672,ST,0,Low progressive carries / Low dribbles attempted,-1.0344,0.0072,0.6553

@@ -1,0 +1,28 @@
+[project]
+name = "xt-recruitment-workbench"
+version = "0.2.0"
+description = "Football recruitment analytics on StatsBomb open data (UEFA Euro 2024)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pandas", "numpy", "scipy", "scikit-learn", "matplotlib", "plotly", "streamlit>=1.50"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["xt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]

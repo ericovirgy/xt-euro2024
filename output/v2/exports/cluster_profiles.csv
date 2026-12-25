@@ -1,0 +1,11 @@
+family,cluster,cluster_name,size,traits,verdict
+AM/W,0,High passes into box / High box entries,15,high passes into box (+0.9 sd); high box entries (+0.8 sd); high progressive carries (+0.8 sd); high xt added by carries (+0.8 sd),unstable: exploratory only
+AM/W,1,Low passes into box / Low box entries,19,low passes into box (-0.7 sd); low box entries (-0.7 sd); low progressive carries (-0.6 sd); low xt added by carries (-0.6 sd),unstable: exploratory only
+CB,0,High xt added by passes / High passes into box,14,high xt added by passes (+1.2 sd); high passes into box (+1.1 sd); high box entries (+1.1 sd); high progressive passes (+1.1 sd),unstable: exploratory only
+CB,1,Low xt added by passes / Low passes into box,34,low xt added by passes (-0.5 sd); low passes into box (-0.5 sd); low box entries (-0.5 sd); low progressive passes (-0.4 sd),unstable: exploratory only
+FB,0,Low xg assisted / Low box entries,28,low xg assisted (-1.0 sd); low box entries (-0.4 sd); low progressive carries (-0.4 sd); low non-penalty shots (-0.3 sd),unstable: exploratory only
+FB,1,High box entries / High progressive carries,7,high box entries (+1.5 sd); high progressive carries (+1.5 sd); high non-penalty shots (+1.2 sd); high xt added by carries (+1.1 sd),unstable: exploratory only
+MID,0,High xt added by carries / High box entries,8,high xt added by carries (+1.5 sd); high box entries (+1.3 sd); high passes into box (+1.2 sd); high progressive carries (+1.2 sd),stable and separated
+MID,1,Low xt added by carries / Low box entries,28,low xt added by carries (-0.4 sd); low box entries (-0.4 sd); low passes into box (-0.3 sd); low progressive carries (-0.3 sd),stable and separated
+ST,0,Low progressive carries / Low dribbles attempted,15,low progressive carries (-0.3 sd); low dribbles attempted (-0.3 sd); low xt added by carries (-0.3 sd); low progressive passes (-0.3 sd),not usable: a cluster has fewer than 5 players
+ST,1,High progressive carries / High dribbles attempted,2,high progressive carries (+2.6 sd); high dribbles attempted (+2.3 sd); high xt added by carries (+2.2 sd); high progressive passes (+2.1 sd),not usable: a cluster has fewer than 5 players

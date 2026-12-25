@@ -1,0 +1,26 @@
+metric,label,players,split_half_r
+pressures_padj,Pressures (possession adj.),140,0.8617
+dribbles,Dribbles attempted,140,0.8572
+passes,Open-play passes,140,0.8286
+prog_carries,Progressive carries,140,0.7939
+carries,Carries,140,0.7754
+box_entries,Box entries,140,0.7507
+final_third_entries,Final third entries,140,0.6759
+shots,Non-penalty shots,140,0.6712
+clearances,Clearances,140,0.6659
+tackles_int_padj,Tackles + interceptions (possession adj.),140,0.629
+key_passes,Key passes (shot assists),140,0.6222
+xt_carry,xT added by carries,140,0.6222
+shot_involvements,"Possessions with a shot, involved",140,0.5878
+dispossessed,Dispossessed,140,0.5419
+npxg,Non-penalty xG,140,0.5118
+prog_passes,Progressive passes,140,0.5059
+passes_into_box,Passes into box,140,0.4851
+xg_assisted,xG assisted,140,0.4649
+fouls_won,Fouls won,140,0.4476
+xt_added,xT added,140,0.4243
+aerials_won,Aerial duels won,140,0.393
+blocks,Blocks,140,0.3591
+recoveries,Ball recoveries,140,0.3147
+xt_pass,xT added by passes,140,0.2856
+np_goals,Non-penalty goals,140,0.1526

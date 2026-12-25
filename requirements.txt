@@ -1,4 +1,9 @@
 pandas
 numpy
+scipy
+scikit-learn
 matplotlib
+plotly
+streamlit>=1.50
 pytest
+ruff

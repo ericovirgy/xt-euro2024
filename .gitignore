@@ -1,5 +1,14 @@
 data/
+output/**/*.sqlite
+output/**/*.bak
+output/**/*.building
 output/*.sqlite
 .venv/
 __pycache__/
 .pytest_cache/
+.ruff_cache/
+*.egg-info/
+# Regenerated locally by `python -m xt.report`; they restate StatsBomb data, so they are not redistributed
+output/v2/exports/dim_player.csv
+output/v2/exports/dim_match.csv
+output/v2/exports/fact_player_match.csv

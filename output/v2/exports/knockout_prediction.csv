@@ -1,0 +1,5 @@
+predictor,teams,pearson,spearman
+xT added,16,0.252,0.4294
+completed moves,16,0.2731,0.3059
+final third entries,16,0.3887,0.5529
+open-play xG,16,0.1218,0.3265

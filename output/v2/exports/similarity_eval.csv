@@ -1,0 +1,3 @@
+metric,players,median_self_rank_pct,mean_self_rank_pct,random_baseline
+euclidean,124,0.125,0.2565,0.5
+cosine,124,0.1333,0.2167,0.5

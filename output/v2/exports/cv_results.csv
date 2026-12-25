@@ -1,0 +1,56 @@
+test,fold,split,model,n,pearson,spearman,mse,skill_vs_constant
+state value,1,train,xT grid,73578,0.1268,0.1802,0.0035,0.0143
+state value,1,train,x coordinate only,73578,0.1046,0.1695,0.0035,0.0109
+team-match association,1,train,xT added,80,0.6906,0.7234,,
+team-match association,1,train,completed moves,80,0.4296,0.4501,,
+team-match association,1,train,final third entries,80,0.5833,0.5624,,
+state value,1,test,xT grid,19804,0.1077,0.1813,0.0044,0.0077
+state value,1,test,x coordinate only,19804,0.0899,0.1705,0.0044,0.008
+team-match association,1,test,xT added,22,0.7082,0.7403,,
+team-match association,1,test,completed moves,22,0.1843,0.127,,
+team-match association,1,test,final third entries,22,0.2673,0.2725,,
+state value,2,train,xT grid,75206,0.122,0.1731,0.0039,0.0125
+state value,2,train,x coordinate only,75206,0.0994,0.164,0.0039,0.0099
+team-match association,2,train,xT added,82,0.6819,0.7209,,
+team-match association,2,train,completed moves,82,0.3546,0.3872,,
+team-match association,2,train,final third entries,82,0.503,0.5035,,
+state value,2,test,xT grid,18176,0.1188,0.2022,0.0026,0.0098
+state value,2,test,x coordinate only,18176,0.1138,0.1891,0.0026,0.0127
+team-match association,2,test,xT added,20,0.7421,0.6496,,
+team-match association,2,test,completed moves,20,0.5321,0.412,,
+team-match association,2,test,final third entries,20,0.6842,0.4221,,
+state value,3,train,xT grid,75870,0.1216,0.1867,0.0036,0.0127
+state value,3,train,x coordinate only,75870,0.1069,0.1761,0.0036,0.0114
+team-match association,3,train,xT added,82,0.6891,0.6926,,
+team-match association,3,train,completed moves,82,0.4149,0.3758,,
+team-match association,3,train,final third entries,82,0.543,0.4613,,
+state value,3,test,xT grid,17512,0.1162,0.154,0.0039,0.0096
+state value,3,test,x coordinate only,17512,0.0778,0.1473,0.0039,0.0054
+team-match association,3,test,xT added,20,0.7662,0.8436,,
+team-match association,3,test,completed moves,20,0.3298,0.4556,,
+team-match association,3,test,final third entries,20,0.593,0.6245,,
+state value,4,train,xT grid,73096,0.1224,0.1778,0.0035,0.0129
+state value,4,train,x coordinate only,73096,0.0978,0.168,0.0035,0.0096
+team-match association,4,train,xT added,82,0.6858,0.689,,
+team-match association,4,train,completed moves,82,0.3449,0.3113,,
+team-match association,4,train,final third entries,82,0.5367,0.4542,,
+state value,4,test,xT grid,20286,0.1239,0.1912,0.0043,0.0107
+state value,4,test,x coordinate only,20286,0.1119,0.1836,0.0043,0.0119
+team-match association,4,test,xT added,20,0.6521,0.5474,,
+team-match association,4,test,completed moves,20,0.4915,0.4197,,
+team-match association,4,test,final third entries,20,0.4863,0.4244,,
+state value,5,train,xT grid,75778,0.1168,0.1837,0.0038,0.0106
+state value,5,train,x coordinate only,75778,0.102,0.1736,0.0038,0.0104
+team-match association,5,train,xT added,82,0.6978,0.7378,,
+team-match association,5,train,completed moves,82,0.3836,0.3806,,
+team-match association,5,train,final third entries,82,0.5135,0.4915,,
+state value,5,test,xT grid,17604,0.1383,0.158,0.003,0.0282
+state value,5,test,x coordinate only,17604,0.0948,0.145,0.0031,0.0092
+team-match association,5,test,xT added,20,0.6477,0.5774,,
+team-match association,5,test,completed moves,20,0.3741,0.3594,,
+team-match association,5,test,final third entries,20,0.612,0.4893,,
+state value,0,pooled test,xT grid,93382,0.1177,0.1752,0.0037,0.0124
+state value,0,pooled test,x coordinate only,93382,0.0918,0.1592,0.0037,0.0093
+team-match association,0,pooled test,xT added,102,0.6789,0.7127,,
+team-match association,0,pooled test,completed moves,102,0.3856,0.3829,,
+team-match association,0,pooled test,final third entries,102,0.536,0.498,,

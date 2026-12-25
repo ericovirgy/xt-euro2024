@@ -1,4 +1,5 @@
 """Pitch geometry for StatsBomb coordinates (120 x 80, attacking left to right)."""
+
 import numpy as np
 
 PITCH_X = 120.0
